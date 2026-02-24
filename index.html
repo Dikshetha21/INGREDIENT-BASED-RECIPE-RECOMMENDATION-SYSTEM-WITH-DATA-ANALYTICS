@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>INGREDIENT-BASED RECIPE RECOMMENDATION SYSTEM WITH DATA ANALYTICS</title>
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Chart.js -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+    <!-- Lottie -->
+    <script src="https://unpkg.com/@lottiefiles/lottie-player@latest/dist/lottie-player.js"></script>
+</head>
+
+<body>
+
+<header>
+    <h1>🍛 SpiceAI</h1>
+    <p>INGREDIENT-BASED RECIPE RECOMMENDATION SYSTEM WITH DATA ANALYTICS</p>
+</header>
+
+<section class="search-section">
+    <input type="text" id="ingredients" placeholder="Enter ingredients (e.g. tomato, onion, paneer)">
+    <button onclick="searchRecipes()">Find Recipes</button>
+</section>
+
+<!-- Loader Animation -->
+<div id="loader" class="loader">
+    <lottie-player 
+        src="https://assets2.lottiefiles.com/packages/lf20_usmfx6bp.json"
+        background="transparent"
+        speed="1"
+        style="width: 200px; height: 200px;"
+        loop autoplay>
+    </lottie-player>
+    <p>Cooking delicious Indian recipes...</p>
+</div>
+
+<section id="recipes" class="recipes-container"></section>
+
+<section class="analytics">
+    <h2>📊 Ingredient Analytics</h2>
+    <canvas id="ingredientChart"></canvas>
+</section>
+
+<script src="script.js"></script>
+
+</body>
+</html>
